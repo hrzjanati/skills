@@ -53,7 +53,7 @@
   },
   {
     "name": "code-review",
-    "description": "بازبینی کد و ریسک تغییرات"
+    "description": "بازبینی کد با روش Superpowers و چک‌لیست ریسک‌های وب و Django"
   },
   {
     "name": "systematic-debugging",
