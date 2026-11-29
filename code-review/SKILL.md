@@ -55,7 +55,17 @@ Product and legal truthfulness
 - Privacy policy, FAQ and help texts that do not match what the code actually does (data sent to third parties, storage, cross-page behaviour).
 - User-facing text inside executable code instead of translation catalogs (see Localization).
 
-## 4. Report
+## 4. Three review rounds (required)
+
+Every review runs as a loop of **three rounds**, whatever the first round finds:
+
+1. **Round 1:** full review of the scope with the checklist. Verify each finding (receiving-code-review) and, when fixes are in scope, fix the confirmed ones and run the tests.
+2. **Round 2:** a fresh reviewer on the updated code. Check that the fixes hold and did not break anything, and look again for what round 1 missed.
+3. **Round 3:** a final fresh pass on the result, with the tests and checks run again.
+
+A round that finds nothing still counts; do not stop early. When the user asked for a review only (no fixes), run three independent passes from different angles (correctness, security, reliability) and merge their findings. Report each round: what it found, what was fixed, what was left open.
+
+## 5. Report
 
 Write the report in the user's language. Order by severity, cite `path:line`, keep each item to what goes wrong and how to fix it, list what is fine, and list what could not be verified (production proxy headers, real third-party delivery, real browsers). Do not change code during a review unless asked; offer the fixes.
 
