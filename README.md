@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 30 agent skills, from idea to production" width="100%">
+<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 31 agent skills, from idea to production" width="100%">
 
-**مجموعه ۳۰ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
+**مجموعه ۳۱ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
 
 [![npm version](https://img.shields.io/npm/v/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
 [![npm downloads](https://img.shields.io/npm/dm/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
 [![GitHub stars](https://img.shields.io/github/stars/hrzjanati/skills?style=flat-square)](https://github.com/hrzjanati/skills)
 ![Claude Code](https://img.shields.io/badge/Claude-Code-D97757?style=flat-square)
 ![Codex](https://img.shields.io/badge/OpenAI-Codex-111827?style=flat-square)
-![Skills](https://img.shields.io/badge/skills-30-0d9488?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-31-0d9488?style=flat-square)
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933?style=flat-square)
 
 [🚀 نصب](#install) · [🧭 مسیر ساخت](#workflow) · [📚 اسکیل‌ها](#skills) · [🇮🇷 سرویس‌ها](#iran) · [⌨️ دستورات](#cli) · [🌐 منابع](#resources)
@@ -48,6 +48,14 @@ npx hrzjanati-skills@latest setup
 
 اسکیل مادر باید مراحل را اجرا کند، نتایج واقعی را گزارش کند و در صورت نبود دسترسی یا شکست تست‌ها آن را اعلام کند. نصب اسکیل به معنی اجرای خودکار پرداخت، ارسال پیامک یا استقرار نیست.
 
+### بازبینی و رفع باگ در سه نوبت
+
+1. تغییرات اولیه را بازبینی کن، فایل و خط هر باگ را مشخص کن، باگ‌های تأییدشده را رفع کن و تست مرتبط را اجرا کن.
+2. بعد از رفع‌های اول، کل تغییرات را روی کد جدید دوباره بخوان. رفع‌های قبلی را بررسی کن، موارد تازه را رفع کن و تست‌ها را دوباره اجرا کن.
+3. بعد از رفع‌های دوم، بار سوم کل تغییرات را بازبینی کن. باگ‌های باقی‌مانده را رفع کن و کد نهایی و معیارهای پذیرش را بررسی کن.
+
+نتیجهٔ هر نوبت را در فایل همان کار در `docs/tasks/` بنویس. تکمیل کار به ثبت هر سه نوبت، رفع باگ‌های تأییدشده در محدودهٔ کار و موفقیت بررسی‌های لازم بستگی دارد.
+
 <a id="skills"></a>
 ## 📚 فهرست اسکیل‌ها | Skill catalog
 
@@ -59,6 +67,7 @@ npx hrzjanati-skills@latest setup
 | --- | --- |
 | [`startup-planning`](https://github.com/hrzjanati/skills/blob/main/startup-planning/SKILL.md) | تعریف MVP و معیار پذیرش |
 | [`startup-orchestrator`](https://github.com/hrzjanati/skills/blob/main/startup-orchestrator/SKILL.md) | مدیریت کل پروژه از ایده تا استقرار |
+| [`project-documentation`](project-documentation/SKILL.md) | گزارش Markdown برای هر کار و ثبت ساختار، معماری و الگوهای طراحی در README |
 | [`frontend-design`](https://github.com/hrzjanati/skills/blob/main/frontend-design/SKILL.md) | طراحی UI/UX و سیستم طراحی |
 | [`web-development`](https://github.com/hrzjanati/skills/blob/main/web-development/SKILL.md) | رابط واکنش‌گرا و توسعه وب |
 | [`localization-i18n`](https://github.com/hrzjanati/skills/blob/main/localization-i18n/SKILL.md) | ترجمه، RTL و ممنوعیت متن فارسی هاردکد |
@@ -91,7 +100,7 @@ npx hrzjanati-skills@latest setup
 | [`webapp-testing`](https://github.com/hrzjanati/skills/blob/main/webapp-testing/SKILL.md) | تست مرورگر و رابط کاربری |
 | [`secure-coding`](https://github.com/hrzjanati/skills/blob/main/secure-coding/SKILL.md) | امنیت، مجوزها و محافظت داده |
 | [`penetration-testing`](https://github.com/hrzjanati/skills/blob/main/penetration-testing/SKILL.md) | ارزیابی امنیتی مجاز و غیرمخرب |
-| [`code-review`](https://github.com/hrzjanati/skills/blob/main/code-review/SKILL.md) | بازبینی کد و ریسک تغییرات |
+| [`code-review`](https://github.com/hrzjanati/skills/blob/main/code-review/SKILL.md) | گزارش فایل و خط باگ و سه نوبت بازبینی، رفع و بررسی |
 | [`systematic-debugging`](https://github.com/hrzjanati/skills/blob/main/systematic-debugging/SKILL.md) | عیب‌یابی مبتنی بر شواهد |
 | [`performance-optimization`](https://github.com/hrzjanati/skills/blob/main/performance-optimization/SKILL.md) | بهینه‌سازی مبتنی بر اندازه‌گیری |
 | [`seo-accessibility`](https://github.com/hrzjanati/skills/blob/main/seo-accessibility/SKILL.md) | سئو و دسترس‌پذیری |
@@ -140,6 +149,27 @@ npx hrzjanati-skills@latest install django-otp-auth --agent both --yes
 - فایل .env خارج از Git و Docker؛ .env.example بدون رمز واقعی.
 - تست ایزوله، بررسی امنیت، مهاجرت و سلامت کانتینر.
 - استقرار هم‌روش با مجوز و دسترسی واقعی و گزارش نتیجه مستند.
+
+## ساختار و معماری مخزن
+
+```text
+.
+├── <skill-name>/          دستورالعمل SKILL.md و منابع همان اسکیل
+├── catalog.json           نام و توضیح اسکیل‌هایی که CLI می‌شناسد
+├── bin/cli.mjs            ورودی نصب، به‌روزرسانی و حذف
+├── docs/tasks/            گزارش Markdown هر کار هوش مصنوعی
+├── scripts/               ساخت ZIP اسکیل‌های مستقل
+├── test/                  تست‌های نصب‌کننده
+├── assets/                تصاویر README
+├── .github/workflows/     فرایند انتشار npm
+└── package.json           ورودی CLI و فایل‌های بستهٔ npm
+```
+
+مخزن ساختار **ماژولار** دارد. هر اسکیل در پوشهٔ خودش تعریف می‌شود و می‌تواند منابع مستقل داشته باشد. نصب‌کننده فهرست اسکیل‌ها را از `catalog.json` می‌خواند، عملیات را بر اساس زیرفرمان اجرا می‌کند و مسیر Codex یا Claude Code را بر اساس مقصد انتخاب می‌کند. [کد نصب‌کننده](bin/cli.mjs)
+
+در نصب از **جایگزینی با پوشهٔ موقت و پشتیبان** استفاده می‌شود. نصب‌کننده اسکیل را در پوشهٔ موقت آماده می‌کند، نسخهٔ تحت مدیریت را پشتیبان می‌گیرد و پوشهٔ جدید را جایگزین می‌کند. فایل نشانگر مالکیت، نسخهٔ تحت مدیریت نصب‌کننده را مشخص می‌کند. [کد نصب‌کننده](bin/cli.mjs)
+
+برای هر کار هوش مصنوعی، یک فایل Markdown در [`docs/tasks/`](docs/tasks/) ثبت می‌شود. گزارش شامل محدوده، تغییرات، تصمیم‌های مهم، نتیجهٔ بررسی‌ها و موارد باقی‌مانده است. در پروژه‌هایی که با این اسکیل‌ها ساخته می‌شوند، README ریشه ساختار واقعی پوشه‌ها، معماری و الگوهای طراحی به‌کاررفته را توضیح می‌دهد. [اسکیل مستندسازی پروژه](project-documentation/SKILL.md)
 
 <a id="cli"></a>
 ## ⌨️ دستورات CLI
