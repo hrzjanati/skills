@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 31 agent skills, from idea to production" width="100%">
+<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 32 agent skills, from idea to production" width="100%">
 
-**مجموعه ۳۱ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
+**مجموعه ۳۲ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
 
 [![npm version](https://img.shields.io/npm/v/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
 [![npm downloads](https://img.shields.io/npm/dm/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
@@ -85,6 +85,7 @@ npx hrzjanati-skills@latest setup
 | [`kavenegar-sms`](https://github.com/hrzjanati/skills/blob/main/kavenegar-sms/SKILL.md) | پیامک سیستمی و OTP کاوه‌نگار |
 | [`sabanovin-sms`](https://github.com/hrzjanati/skills/blob/main/sabanovin-sms/SKILL.md) | پیامک مشتریان و وضعیت تحویل صبانوین |
 | [`zibal-payment`](https://github.com/hrzjanati/skills/blob/main/zibal-payment/SKILL.md) | پرداخت، Callback و تأیید تراکنش زیبال |
+| [`iran-business-compliance`](https://github.com/hrzjanati/skills/blob/main/iran-business-compliance/SKILL.md) | اینماد، درگاه واقعی و قوانین پیامک: صفحه‌های حقوقی، رسید، بازپرداخت، کد ملی، شبا و تاریخ شمسی |
 
 ### 🛡️ کیفیت و امنیت
 
