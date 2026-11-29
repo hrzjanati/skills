@@ -8,6 +8,10 @@
     "description": "مدیریت گردش کار کامل ساخت استارتاپ"
   },
   {
+    "name": "project-documentation",
+    "description": "گزارش Markdown هر کار و مستندسازی ساختار پروژه در README"
+  },
+  {
     "name": "frontend-design",
     "description": "طراحی UI/UX، سیستم طراحی و UI/UX Pro Max"
   },
@@ -53,7 +57,7 @@
   },
   {
     "name": "code-review",
-    "description": "بازبینی کد و ریسک تغییرات"
+    "description": "گزارش فایل و خط باگ و سه نوبت بازبینی، رفع و بررسی"
   },
   {
     "name": "systematic-debugging",
