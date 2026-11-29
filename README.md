@@ -91,7 +91,7 @@ npx hrzjanati-skills@latest setup
 | [`webapp-testing`](https://github.com/hrzjanati/skills/blob/main/webapp-testing/SKILL.md) | تست مرورگر و رابط کاربری |
 | [`secure-coding`](https://github.com/hrzjanati/skills/blob/main/secure-coding/SKILL.md) | امنیت، مجوزها و محافظت داده |
 | [`penetration-testing`](https://github.com/hrzjanati/skills/blob/main/penetration-testing/SKILL.md) | ارزیابی امنیتی مجاز و غیرمخرب |
-| [`code-review`](https://github.com/hrzjanati/skills/blob/main/code-review/SKILL.md) | بازبینی کد و ریسک تغییرات |
+| [`code-review`](https://github.com/hrzjanati/skills/blob/main/code-review/SKILL.md) | بازبینی کد با روش [Superpowers](https://github.com/obra/superpowers) (بازبین تازه، قالب ثابت، تأیید هر یافته) و چک‌لیست ریسک‌های وب و Django |
 | [`systematic-debugging`](https://github.com/hrzjanati/skills/blob/main/systematic-debugging/SKILL.md) | عیب‌یابی مبتنی بر شواهد |
 | [`performance-optimization`](https://github.com/hrzjanati/skills/blob/main/performance-optimization/SKILL.md) | بهینه‌سازی مبتنی بر اندازه‌گیری |
 | [`seo-accessibility`](https://github.com/hrzjanati/skills/blob/main/seo-accessibility/SKILL.md) | سئو و دسترس‌پذیری |
