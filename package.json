@@ -1,6 +1,6 @@
 {
   "name": "hrzjanati-skills",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Independent AI agent skills and startup kit for Claude Code and OpenAI Codex",
   "type": "module",
   "bin": {

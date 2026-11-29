@@ -9,7 +9,7 @@
   },
   {
     "name": "frontend-design",
-    "description": "طراحی UI/UX، سیستم طراحی و UI/UX Pro Max"
+    "description": "چیدمان با UI/UX Pro Max، بازبینی UX و UI با Apple Design در سه دور"
   },
   {
     "name": "web-development",
@@ -37,7 +37,7 @@
   },
   {
     "name": "secure-coding",
-    "description": "کدنویسی امن و محافظت داده‌ها"
+    "description": "کدنویسی امن و بازبینی امنیتی سه‌دوره با OWASP ASVS"
   },
   {
     "name": "penetration-testing",
@@ -53,7 +53,7 @@
   },
   {
     "name": "code-review",
-    "description": "بازبینی کد با روش Superpowers و چک‌لیست ریسک‌های وب و Django"
+    "description": "بازبینی کد در سه دور با روش Superpowers و چک‌لیست ریسک‌های وب و Django"
   },
   {
     "name": "systematic-debugging",

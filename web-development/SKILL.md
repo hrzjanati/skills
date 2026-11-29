@@ -7,7 +7,7 @@ description: Implement websites and web interfaces with maintainable components 
 
 ## Workflow and rules
 
-Inspect existing stack; prefer Django templates, Tailwind and HTMX for simple server-rendered projects, not mandatory for every project. Use semantic HTML, progressive enhancement, reusable components and server-side validation. Escape template values in JavaScript with escapejs or json_script; never inject untrusted HTML. Keep secrets server-side. Build assets, run tests and inspect mobile/desktop behavior. Avoid adding dependencies without a clear need.
+Every page, view or component with a user interface follows the required workflow in `frontend-design`: layout with UI/UX Pro Max, UX and UI review with Apple Design, three review rounds. Inspect existing stack; prefer Django templates, Tailwind and HTMX for simple server-rendered projects, not mandatory for every project. Use semantic HTML, progressive enhancement, reusable components and server-side validation. Escape template values in JavaScript with escapejs or json_script; never inject untrusted HTML. Keep secrets server-side. Build assets, run tests and inspect mobile/desktop behavior. Avoid adding dependencies without a clear need.
 
 ## Completion
 
