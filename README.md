@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 30 agent skills, from idea to production" width="100%">
+<img src="https://raw.githubusercontent.com/hrzjanati/skills/main/assets/banner.svg" alt="HRZJanati Skills — 31 agent skills, from idea to production" width="100%">
 
-**مجموعه ۳۰ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
+**مجموعه ۳۱ اسکیل تخصصی برای توسعه نرم‌افزار و ساخت استارتاپ**
 
 [![npm version](https://img.shields.io/npm/v/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
 [![npm downloads](https://img.shields.io/npm/dm/hrzjanati-skills?style=flat-square)](https://www.npmjs.com/package/hrzjanati-skills)
@@ -44,7 +44,9 @@ npx hrzjanati-skills@latest setup
 
 پس از نصب، فقط همین یک درخواست را به دستیار بدهید. اسکیل مادر یک‌بار سؤال‌های لازم را می‌پرسد و بعد همهٔ مراحل را خودش تا آخر انجام می‌دهد؛ فقط برای واردکردن کلیدها، کارهای پولی و دسترسی استقرار منتظر شما می‌ماند:
 
-> با استفاده از startup-orchestrator و اسکیل‌های hrzjanati، پروژه من را از صفر طراحی و پیاده‌سازی کن. معماری، حساب کاربری، OTP، ترجمه، امنیت، تست و Docker را رعایت کن و با مجوزهای لازم روی هم‌روش مستقر کن.
+> با startup-orchestrator یک اپ مدیریت ساختمان برایم بساز.
+
+اسکیل اول پرسش‌ها را یک‌جا می‌پرسد (وب، PWA، اندروید یا iOS؛ انتشار روی هم‌روش؛ طرح مرجعی که دوست داری)، بعد مشخصات و برنامه را برای تأیید نشان می‌دهد و پس از تأیید، معماری، حساب کاربری، OTP، ترجمه، طراحی، امنیت، تست، Docker و استقرار را تا آخر پیش می‌برد.
 
 اسکیل مادر باید مراحل را اجرا کند، نتایج واقعی را گزارش کند و در صورت نبود دسترسی یا شکست تست‌ها آن را اعلام کند. نصب اسکیل به معنی اجرای خودکار پرداخت، ارسال پیامک یا استقرار نیست.
 
@@ -58,9 +60,10 @@ npx hrzjanati-skills@latest setup
 | اسکیل | کاربرد |
 | --- | --- |
 | [`startup-planning`](https://github.com/hrzjanati/skills/blob/main/startup-planning/SKILL.md) | تعریف MVP و معیار پذیرش |
-| [`startup-orchestrator`](https://github.com/hrzjanati/skills/blob/main/startup-orchestrator/SKILL.md) | مدیریت کل پروژه از ایده تا استقرار |
+| [`startup-orchestrator`](https://github.com/hrzjanati/skills/blob/main/startup-orchestrator/SKILL.md) | ساخت کامل محصول دیجیتال با یک درخواست: پرسش‌های اول، تأیید طرح، ساخت تا استقرار |
 | [`frontend-design`](https://github.com/hrzjanati/skills/blob/main/frontend-design/SKILL.md) | طراحی UI/UX و سیستم طراحی |
 | [`web-development`](https://github.com/hrzjanati/skills/blob/main/web-development/SKILL.md) | رابط واکنش‌گرا و توسعه وب |
+| [`mobile-app`](https://github.com/hrzjanati/skills/blob/main/mobile-app/SKILL.md) | PWA، اندروید، iOS یا Flutter روی API مستند، و انتشار در بازار، مایکت و استورها |
 | [`localization-i18n`](https://github.com/hrzjanati/skills/blob/main/localization-i18n/SKILL.md) | ترجمه، RTL و ممنوعیت متن فارسی هاردکد |
 
 ### 🐍 بک‌اند و حساب کاربری
